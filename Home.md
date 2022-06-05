@@ -1,3 +1,5 @@
+### 8) DataType table
+![20220517](https://user-images.githubusercontent.com/12446917/172042227-6fc6801a-e622-46ac-b625-1222f8e7da7c.png)
 
 ***
 ### 7) Numeric Format String
