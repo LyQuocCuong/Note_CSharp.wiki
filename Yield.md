@@ -12,8 +12,8 @@
 ![image](https://user-images.githubusercontent.com/12446917/172044792-b8b748fc-e7ce-48e8-a1c7-f1b27eaa93a0.png)
 
 ***
-### 2) Rule of an Iterator (2 rules)
-![image](https://user-images.githubusercontent.com/12446917/172044736-45e9ad32-c1a0-4494-9908-9d967a14973b.png)
+### 2) Iterator use Yield (2 rules)
+![image](https://user-images.githubusercontent.com/12446917/172046123-652a8b5c-bc8d-4699-a1a1-10441d27e556.png)
 
 ***
 ### 1) Yield ?
