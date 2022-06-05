@@ -1,6 +1,6 @@
 
 ### 12) Convert Implicitly & Explicitly
-![image](https://user-images.githubusercontent.com/12446917/172044605-3acf795d-ae76-40d8-969c-dc8fbacf756d.png)
+![image](https://user-images.githubusercontent.com/12446917/172045120-570a3bbf-3e6a-4403-990f-4778b254f0b0.png)
 ![image](https://user-images.githubusercontent.com/12446917/172044648-0b2bf0f4-d2ee-4f9a-9028-d5cfc05d59df.png)
 
 ***
@@ -13,7 +13,7 @@
 
 ***
 ### 9) Decimal & Double (Using)
-![image](https://user-images.githubusercontent.com/12446917/172044484-509ea252-95a8-4b87-aedf-2f87def0c2d6.png)
+![image](https://user-images.githubusercontent.com/12446917/172045157-beb6e9b2-9201-4d1a-be84-e56bae89ad3f.png)
 
 ***
 ### 8) Unexpected Rounding Error
