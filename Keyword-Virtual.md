@@ -1,4 +1,10 @@
 
+***
+### 5) When use "override" or "new" ?
+![image](https://user-images.githubusercontent.com/12446917/172046938-d8765e30-82ca-45cc-bf82-a5f19b2247dc.png)
+![image](https://user-images.githubusercontent.com/12446917/172046950-fb335815-d79d-4e70-922c-4ffcae93ac5b.png)
+
+***
 ### 4) Prevent "override" virtual method
 ![image](https://user-images.githubusercontent.com/12446917/172046727-37417025-d1f1-4a46-aebb-c9962e8babf6.png)
 ![image](https://user-images.githubusercontent.com/12446917/172046763-82c33486-5432-448e-a7ff-26355409859b.png)
