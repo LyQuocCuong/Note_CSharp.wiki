@@ -1,5 +1,9 @@
 
 ***
+### 8) Property with and without Accessor
+![image](https://user-images.githubusercontent.com/12446917/173244248-4152a62d-6e02-41c3-954c-af8563e697ad.png)
+
+***
 ### 7) Duplicated property
 ![image](https://user-images.githubusercontent.com/12446917/173225379-b9a31a0c-5894-4844-88ef-765d9d014d08.png)
 
